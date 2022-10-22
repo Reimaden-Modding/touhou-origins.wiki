@@ -8,3 +8,5 @@ This wiki will list the power types and other useful stuff added by this mod.
 - `behavior`: Enum, accepts either `hostile`, `neutral`, or `passive`.
 - `entities`: An [Array](https://origins.readthedocs.io/en/latest/types/data_types/array/) of [Entity Type](https://origins.readthedocs.io/en/latest/types/entity_condition_types/entity_type/) [Identifiers](https://origins.readthedocs.io/en/latest/types/data_types/identifier/). Can be empty.
 - `inverted`: A [Boolean](https://origins.readthedocs.io/en/latest/types/data_types/boolean/). Optional.
+
+[Example](https://github.com/Maxmani/touhou-origins/blob/1.19/src/main/resources/data/touhouorigins/powers/presence_of_no_merit.json)
