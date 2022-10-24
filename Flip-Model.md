@@ -1,0 +1,1 @@
+`touhouorigins:flip_model` Causes the entity's model to flip upside down as if it had been named "Dinnerbone". Allows conditions.
