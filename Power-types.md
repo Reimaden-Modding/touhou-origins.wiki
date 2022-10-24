@@ -5,4 +5,5 @@
 - `inverted`: A [Boolean](https://origins.readthedocs.io/en/latest/types/data_types/boolean/). Optional.
 
 [Example 1](https://github.com/Maxmani/touhou-origins/blob/1.19/src/main/resources/data/touhouorigins/powers/presence_of_no_merit.json), [Example 2](https://github.com/Maxmani/touhou-origins/blob/1.19/src/main/resources/data/touhouorigins/powers/one_of_us.json)
-***
+
+`touhouorigins:flip_model` Causes the entity's model to flip upside down as if it had been named "Dinnerbone". Allows conditions.
