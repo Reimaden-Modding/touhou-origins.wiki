@@ -1,0 +1,1 @@
+`touhouorigins:enchantability` An item condition type which gets the item's enchantability. Vanilla enchantability values can be found on the minecraft wiki.
