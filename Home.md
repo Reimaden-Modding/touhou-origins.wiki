@@ -1,2 +1,1 @@
-## Welcome to the Touhou Origins wiki!
-This wiki will list the power types and other useful stuff added by this mod.
+Refer to [Voile](https://docs.reimaden.net/voile/introduction/)'s documentation for information on the custom power types in Touhou Origins.
